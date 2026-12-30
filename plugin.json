@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dev-quality-guardian",
+  "version": "0.1.0",
+  "description": "Seven development assurance skills for UX, architecture, quality, performance, security, documentation and auditable build logs.",
+  "author": {
+    "name": "Plugin owner"
+  },
+  "keywords": [
+    "software-development",
+    "ux-review",
+    "architecture",
+    "testing",
+    "performance",
+    "security",
+    "documentation",
+    "build-logs"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Dev Quality Guardian",
+        "shortDescription": "Seven software quality checks",
+        "longDescription": "Review UI and architecture, run available code checks, profile performance, audit security, generate documentation, and record auditable development decisions. Skills provide workflows and report templates; commands require a connected execution environment.",
+        "developerName": "Plugin owner",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Review this project end-to-end using all seven quality skills, and produce a prioritized remediation plan.",
+          "Run architecture, quality, performance and security reviews on this repository.",
+          "Create documentation and an evidence-based build log for this project."
+        ]
+      }
+    }
+  }
+}
